@@ -1,0 +1,436 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #101820;
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.calendar {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 25px;
+}
+
+.date {
+  font-size: clamp(90px, 25vw, 180px);
+  font-weight: bold;
+  line-height: 1;
+}
+
+.day {
+  font-size: 32px;
+  margin-top: 20px;
+}
+
+.month {
+  font-size: 22px;
+  margin-top: 10px;
+  color: #c5c5c5;
+}
+
+.holiday {
+  margin-top: 35px;
+  padding: 15px 25px;
+  background: #d6a84b;
+  color: #171717;
+  border-radius: 12px;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.normal-day {
+  display: none;
+}
+/* MY DAY 2027 - PREMIUM DESIGN */
+
+body {
+    background: #101827;
+    color: #ffffff;
+    min-height: 100vh;
+    display: block;
+    font-family: Arial, sans-serif;
+}
+
+.app {
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 35px;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #334155;
+}
+
+.brand {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.location {
+    color: #94a3b8;
+}
+
+.hero {
+    text-align: center;
+    padding: 65px 15px;
+}
+
+.eyebrow {
+    color: #94a3b8;
+    font-size: 20px;
+    letter-spacing: 3px;
+}
+
+.day-number {
+    font-size: 100px;
+    font-weight: bold;
+    color: #facc15;
+}
+
+#weekday {
+    font-size: clamp(55px, 10vw, 110px);
+    font-weight: 800;
+    margin: 10px 0;
+}
+
+.full-date {
+    font-size: 25px;
+    color: #cbd5e1;
+}
+
+.holiday-badge,
+.holiday-name {
+    margin-top: 15px;
+    font-size: 22px;
+    font-weight: bold;
+    color: #facc15;
+}
+
+.navigation {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 20px auto;
+}
+
+button {
+    padding: 12px 22px;
+    border: 1px solid #475569;
+    border-radius: 10px;
+    background: #1e293b;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #eab308;
+    color: #101827;
+}
+
+.calendar-section {
+    margin-top: 35px;
+    padding: 25px;
+    background: #1e293b;
+    border-radius: 18px;
+}
+
+.calendar-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#calendarMonth {
+    font-size: 26px;
+}
+
+@media (max-width: 600px) {
+    .app {
+        padding: 15px;
+    }
+
+    .hero {
+        padding: 45px 10px;
+    }
+
+    .day-number {
+        font-size: 75px;
+    }
+
+    .navigation {
+        flex-wrap: wrap;
+    }
+}
+.live-clock {
+    font-size: 28px;
+    font-weight: 700;
+    color: #ffd43b;
+    letter-spacing: 4px;
+    margin-top: 15px;
+    text-align: center;
+    font-family: monospace;
+    text-shadow: 0 0 15px rgba(255, 212, 59, 0.4);
+}
+/* MY DAY 2027 - PREMIUM DARK */
+
+body {
+    background: linear-gradient(135deg, #080808, #191919, #080808);
+    color: #ffffff;
+}
+
+.live-clock {
+    color: #ffd700;
+    font-size: 32px;
+    font-weight: bold;
+    letter-spacing: 5px;
+    text-shadow: 0 0 20px rgba(255, 215, 0, 0.6);
+}
+
+.full-date {
+    color: #ffd700;
+    font-size: 70px;
+    font-weight: 800;
+    text-shadow: 0 0 25px rgba(255, 215, 0, 0.3);
+}
+
+.holiday-name {
+    color: #ffd700;
+    font-weight: bold;
+}
+
+.holiday-badge {
+    background: #ffd700;
+    color: #111111;
+    border-radius: 20px;
+    padding: 8px 18px;
+}
+/* FULL SCREEN EXPERIENCE */
+
+.main-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.full-date {
+    font-size: clamp(60px, 12vw, 120px);
+    line-height: 1.1;
+}
+
+.live-clock {
+    margin-top: 20px;
+}
+
+.holiday-name {
+    font-size: 24px;
+    margin-top: 15px;
+}
+
+* {
+    transition: all 0.3s ease;
+}
+@keyframes fadeInDate {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.full-date {
+    animation: fadeInDate 0.8s ease;
+}
+
+.holiday-name {
+    animation: fadeInDate 1s ease;
+}
+
+.live-clock {
+    animation: fadeInDate 1.2s ease;
+}
+/* FESTIVAL CELEBRATION */
+
+.holiday-badge {
+    animation: holidayGlow 2s infinite alternate;
+}
+
+@keyframes holidayGlow {
+    from {
+        box-shadow: 0 0 5px #ffd700;
+        transform: scale(1);
+    }
+    to {
+        box-shadow: 0 0 25px #ffd700;
+        transform: scale(1.05);
+    }
+}
+
+.holiday-name {
+    color: #ffd700;
+    text-shadow: 0 0 15px rgba(255, 215, 0, 0.7);
+}
+/* HOLIDAY CELEBRATION */
+
+.holiday-celebration {
+    background: radial-gradient(circle, #292000, #080808 75%);
+}
+
+.holiday-celebration .holiday-badge {
+    animation: holidayGlow 1s infinite alternate;
+}
+
+.holiday-celebration .holiday-name {
+    animation: fadeInDate 1s ease infinite alternate;
+    color: #ffd700;
+}
+
+.holiday-celebration .full-date {
+    text-shadow: 0 0 30px #ffd700;
+}
+/* Holiday and Festival Date Colors */
+
+.day.holiday {
+    background-color: #ffcccc !important;
+    color: #d00000 !important;
+    border: 2px solid #d00000;
+    font-weight: bold;
+}
+
+.day.festival {
+    background-color: #ffe0b2 !important;
+    color: #e65100 !important;
+    border: 2px solid #e65100;
+    font-weight: bold;
+}
+/* Government Holiday - Red */
+.calendar-day.pink {
+    background: #ffcccc !important;
+    color: #c00000 !important;
+    border: 2px solid #e00000 !important;
+    font-weight: bold;
+}
+
+/* Festival - Orange */
+.calendar-day.yellow {
+    background: #ffe0b2 !important;
+    color: #b45309 !important;
+    border: 2px solid #f59e0b !important;
+    font-weight: bold;
+}
+
+/* Selected Date - Blue */
+.calendar-day.selected {
+    background: #2563eb !important;
+    color: white !important;
+    border: 2px solid #1d4ed8 !important;
+}
+/* Professional Calendar Legend */
+
+.legend {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 20px;
+}
+
+.legend span {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 12px;
+    color: #ffffff;
+}
+
+.legend i {
+    width: 13px;
+    height: 13px;
+    display: inline-block;
+    border-radius: 4px;
+}
+
+.legend .pink {
+    background: #ffcccc;
+}
+
+.legend .yellow {
+    background: #ffe0b2;
+}
+
+.legend .grey {
+    background: #999999;
+}
+
+.legend .blue {
+    background: #2563eb;
+}
+.celebration-message {
+    margin: 15px auto;
+    max-width: 90%;
+    color: #ffd166;
+    font-size: 17px;
+    font-weight: 600;
+    text-align: center;
+    animation: celebrationGlow 2s infinite alternate;
+}
+
+@keyframes celebrationGlow {
+    from {
+        opacity: 0.7;
+        transform: scale(0.98);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1.02);
+    }
+}
+/* Sunday Highlight - White */
+
+.calendar-day.sunday {
+    background: #ffffff !important;
+    color: #111827 !important;
+    border: 2px solid #d1d5db !important;
+    font-weight: bold;
+}
+
+/* Sunday hover */
+.calendar-day.sunday:hover {
+    background: #f3f4f6 !important;
+    color: #111827 !important;
+}
+/* MP Government Holiday - Green */
+.calendar-day.green {
+    background: #bbf7d0 !important;
+    color: #166534 !important;
+    border: 2px solid #16a34a !important;
+    font-weight: bold;
+}

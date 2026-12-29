@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="manifest" href="./manifest.json">
+<meta name="theme-color" content="#101827">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"> 
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101827">
+  <title>MY DAY 2027</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand">MY DAY <span>2027</span></div>
+      <div class="location">INDIA · MADHYA PRADESH</div>
+    </header>
+
+    <section class="hero">
+      <div class="eyebrow" id="monthYear">JANUARY 2027</div>
+      <div class="day-number" id="dayNumber">01</div>
+      <h1 id="weekday">FRIDAY</h1>
+      <div class="full-date" id="fullDate"></div>
+      <div class="live-clock" id="liveClock">00:00:00</div>
+      <div class="holiday-badge" id="holidayBadge"></div>
+      <div class="holiday-name" id="holidayName"></div>
+      <div class="celebration-message" id="celebrationMessage"></div>
+    </section>
+
+    <section class="navigation">
+      <button id="prevDay">← Previous</button>
+      <button id="today">Today</button>
+      <button id="nextDay">Next →</button>
+    </section>
+
+    <section class="calendar-section">
+      <div class="calendar-heading">
+        <button id="prevMonth">‹</button>
+        <h2 id="calendarMonth">January 2027</h2>
+        <button id="nextMonth">›</button>
+      </div>
+      <div class="weekdays">
+        <span>Sun</span><span>Mon</span><span>Tue</span>
+        <span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+      </div>
+      <div class="calendar-grid" id="calendarGrid"></div>
+      <div class="legend">
+  <span><i class="pink"></i> Government Holiday</span>
+  <span><i class="yellow"></i> Festival</span>
+  <span><i class="grey"></i> Sunday</span>
+  <span><i class="blue"></i> Selected Date</span>
+</div>
+    </section>
+
+    <footer>EVERY DAY IS A NEW BEGINNING · 2027</footer>
+  </main>
+  <script src="script.js"></script>
+  <script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js")
+      .then(() => console.log("MY DAY 2027 PWA Ready"))
+      .catch(error => console.log("PWA Error:", error));
+  });
+}
+</script>
+</body>
+</html>
